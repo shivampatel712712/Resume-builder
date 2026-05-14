@@ -15,33 +15,31 @@ function App() {
   useEffect(() => {
 
     const data = {
-      name: "Rushan Vahora",
+      name: "Shivam Patel",
 
-      location: "Nadiad, Gujarat",
+      location: "Anand / Ravdapura",
 
       contact: {
-        email: "rushanvahora081@gmail.com",
-        phone: "+91 8733962945",
-        github: "https://github.com/Rushanvahora081",
-        linkedin: "https://linkedin.com"
+        email: "shivampatel0712@gmail.com",
+        phone: "+91 6352821160",
+        github: "https://github.com/shivampatel712712",
+        linkedin: "https://www.linkedin.com/in/shivam-patel-9a2a7831b"
       },
 
       summary:
-        "Motivated pre-final year Information Technology student with strong foundation in Full Stack Web Development. Skilled in React, JavaScript, Python, Django, MongoDB and MySQL with interest in building modern web applications.",
+        "Dedicated B-Tech student specializing in Information Technology with strong foundation in web development. Proficient in modern technologies including HTML, CSS, JavaScript, React, Node.js, and database management. Known for excellent communication skills and collaborative teamwork approach.",
 
       skills: [
         "HTML",
         "CSS",
         "JavaScript",
-        "React JS",
-        "Angular JS",
-        "Python",
-        "Django",
-        "Node JS",
-        "MongoDB",
-        "MySQL",
+        "React",
+        "Node.js",
         "Git",
-        "GitHub"
+        "GitHub",
+        "MySQL",
+        "Communication",
+        "Teamwork"
       ]
     }
 

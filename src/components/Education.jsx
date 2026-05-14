@@ -3,26 +3,25 @@ function Education() {
   const educationData = [
     {
       degree: "Bachelor of Technology - Information Technology",
-      college:
-        "Charutar Vidya Mandal University | Madhuben and Bhanubhai Patel Institute of Technology",
+      college: "MBIT | CVM University",
       location: "Anand, Gujarat",
-      score: "CGPA: 7.84/10",
+      score: "SGPA: 8.83/10",
       year: "2023 - 2027"
     },
 
     {
-      degree: "12th - Gujarat Board (GSHSEB)",
-      college: "Vision School Of Science",
-      location: "Nadiad, Gujarat",
-      score: "54.46%",
+      degree: "12th - CBSE",
+      college: "D.N High School",
+      location: "Anand, Gujarat",
+      score: "50%",
       year: "2023"
     },
 
     {
-      degree: "10th - Gujarat Board (GSHSEB)",
-      college: "SGETS",
-      location: "Nadiad, Gujarat",
-      score: "65.66%",
+      degree: "10th - CBSE",
+      college: "D.N High School",
+      location: "Anand, Gujarat",
+      score: "94%",
       year: "2021"
     }
   ]

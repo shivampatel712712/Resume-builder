@@ -3,42 +3,42 @@ function Projects() {
   const projects = [
 
     {
-      title: "Smart Workforce Resource Allocation (SWRAS)",
-      badge: "Full stack",
+      title: "Employee Management System",
+      badge: "Full Stack",
       summary:
-        "End-to-end HR operations dashboard with role-based access for admins, managers, and staff.",
+        "Comprehensive system for managing employee records with role-based access and intuitive dashboard.",
       highlights: [
-        "Attendance, payroll, leave, and task routing in one React SPA",
-        "JWT-secured Node APIs with MongoDB models for org hierarchy",
-        "Audit-friendly activity logs and exportable payroll summaries"
+        "Dynamic CRUD operations for employee records with search functionality",
+        "Secure authentication system with password encryption",
+        "Responsive UI with modern styling and mobile compatibility"
       ],
-      tags: ["React", "Node.js", "MongoDB", "RBAC"]
+      tags: ["HTML", "CSS", "JavaScript", "MySQL", "Node.js"]
     },
 
     {
-      title: "Smart City Issue Tracker",
-      badge: "Web platform",
+      title: "Inventory Tracking Portal",
+      badge: "Web Application",
       summary:
-        "Public reporting tool for roads, utilities, and sanitation with a live admin console.",
+        "Real-time inventory monitoring system for small businesses with low-stock alerts.",
       highlights: [
-        "Map-backed complaint submission with photo attachments",
-        "SLA timers and status history visible to residents",
-        "Admin workflows for assignment, escalation, and closure"
+        "Interactive dashboard with real-time inventory statistics",
+        "Automated low-stock notifications via email",
+        "Export functionality for inventory reports"
       ],
-      tags: ["React", "REST API", "Maps"]
+      tags: ["JavaScript", "MySQL", "React", "Git"]
     },
 
     {
-      title: "Customer Service Desk",
-      badge: "CRUD + workflows",
+      title: "Personal Portfolio Website",
+      badge: "Responsive Design",
       summary:
-        "Ticket lifecycle app for support teams with searchable queues and canned responses.",
+        "Modern portfolio showcasing projects and skills with smooth animations and clean layout.",
       highlights: [
-        "Full ticket CRUD with priorities, tags, and internal notes",
-        "Integrated backend validation and optimistic UI updates",
-        "Role-scoped views for agents vs supervisors"
+        "Fully responsive design optimized for all devices",
+        "Interactive skill showcase with animated progress bars",
+        "Integrated contact form with validation"
       ],
-      tags: ["React", "Express", "MySQL"]
+      tags: ["HTML", "CSS", "JavaScript", "React", "GitHub"]
     }
   ]
 
